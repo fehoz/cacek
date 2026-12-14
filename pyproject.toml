@@ -1,0 +1,4 @@
+[project]
+name = "cacek"
+version = "0.1.0"
+description = "cacek: compact csv utility for dup key scan (python)"
